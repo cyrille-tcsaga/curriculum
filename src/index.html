@@ -1,379 +1,353 @@
-<!DOCTYPE html>
-<html lang="fr">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta content="IE=edge" http-equiv="X-UA-Compatible">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <link href="/dist/output.css" rel="stylesheet">
-    <link href="./style/style.css" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV — IT & Web Consultant – ECCE (AfDB)</title>
+
+    <!-- Icons (Material Design Icons) -->
     <link href="https://cdn.jsdelivr.net/npm/@mdi/font@7.2.96/css/materialdesignicons.min.css" rel="stylesheet">
-    <!-- Poppins font -->
+    <!-- Poppins/Nunito font (as provided) -->
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>Curriculum vitae</title>
+
+    <!-- TailwindCSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'],
+                    },
+                    colors: {
+                        afdb: {
+                            50: '#eef9fb',
+                            100: '#d6f0f6',
+                            200: '#aee1ed',
+                            300: '#7ecddd',
+                            400: '#4eb3c7',
+                            500: '#2d96ac',
+                            600: '#20788e',
+                            700: '#1b6174',
+                            800: '#184f5f',
+                            900: '#143f4d',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Print styles for a clean A4 export */
+        @media print {
+            html, body { height: auto; }
+            .no-print { display: none !important; }
+            .page { box-shadow: none !important; margin: 0 !important; }
+        }
+    </style>
 </head>
+<body class="font-sans antialiased">
+<!-- Header actions -->
+<div class="no-print max-w-3xl mx-auto pt-6 px-4">
+    <div class="flex items-center justify-between">
+        <h1 class="text-xl font-semibold text-slate-700">AfDB CV — Template (Annex I)</h1>
+        <button onclick="window.print()" class="inline-flex items-center gap-2 rounded-xl bg-afdb-600 hover:bg-afdb-700 text-white px-4 py-2 shadow">
+            <i class="mdi mdi-printer text-lg"></i>
+            <span>Print / Save as PDF</span>
+        </button>
+    </div>
+</div>
 
-<body>
-<div class="a4-format mt-1" id="cv-content">
-    <header class="w-full h-32 bg-blue-100 rounded-tl-3xl rounded-br-3xl">
-        <div class="text-end items-center pt-7 pr-5">
-            <h1 class="text-2xl font-bold">Cyrille TOUMI TCHATCHOUANG</h1>
+<!-- Page -->
+<main class="page max-w-3xl mx-auto bg-white shadow-sm ring-1 ring-slate-200 my-6 p-6 md:p-10 rounded-2xl">
+    <!-- Top identity block -->
+    <section class="border-b pb-6 mb-6">
+        <div class="flex items-start gap-4">
+            <div class="shrink-0 w-16 h-16 rounded-2xl bg-afdb-100 flex items-center justify-center">
+                <i class="mdi mdi-account-tie text-afdb-700 text-3xl"></i>
+            </div>
+            <div class="flex-1">
+                <p class="text-sm text-slate-500">Title of the Assignment</p>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900">IT & Web Consultant – Country Economics Department (ECCE)</h2>
+                <p class="text-sm mt-1 text-slate-600">Department: Country Economics Department (ECCE) – African Development Bank</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal info -->
+    <section class="grid sm:grid-cols-2 gap-6">
+        <div>
+            <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-card-account-details-outline text-afdb-600"></i> Personal Information</h3>
+            <div class="space-y-1 text-sm">
+                <p><span class="font-semibold">Surname:</span> TOUMI TCHATCHOUANG</p>
+                <p><span class="font-semibold">First Name:</span> Cyrille</p>
+                <p><span class="font-semibold">Birth Date:</span> 23/06/1999 </p>
+                <p><span class="font-semibold">Nationality:</span> Cameroonian</p>
+                <p><span class="font-semibold">Address:</span> Tougang Village, Bafoussam</p>
+                <p><span class="font-semibold">Country:</span> Cameroon</p>
+            </div>
+        </div>
+        <div>
+            <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-phone text-afdb-600"></i> Contacts</h3>
+            <div class="space-y-1 text-sm">
+                <p><span class="font-semibold">Telephone:</span> +237 689 57 09 81</p>
+                <p><span class="font-semibold">E-mail:</span> cyrilletoumidev@gmail.com</p>
+                <p><span class="font-semibold">LinkedIn:</span> linkedin.com/in/cyrille-toumi/</p>
+                <p><span class="font-semibold">GitHub:</span> github.com/CyrilleSaga</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AfDB relatives -->
+    <section class="mt-6">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-bank text-afdb-600"></i> AfDB Employment of Family Members</h3>
+        <div class="text-sm space-y-2">
+            <p>Are any of your family members employed in the African Development Bank?</p>
+            <div class="flex items-center gap-6">
+                <label class="inline-flex items-center gap-2"><span class="inline-block w-3 h-3 rounded-full bg-slate-200 ring-1 ring-slate-300"></span> Yes</label>
+                <label class="inline-flex items-center gap-2"><span class="inline-block w-3 h-3 rounded-full bg-afdb-600"></span> No</label>
+            </div>
+            <p class="text-slate-500">If "Yes", provide: Name, Relationship, Organisation Unit, Place of Assignment.</p>
+        </div>
+    </section>
+
+    <!-- Languages -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-translate text-afdb-600"></i> Languages</h3>
+        <div class="overflow-hidden rounded-xl ring-1 ring-slate-200">
+            <table class="min-w-full text-sm">
+                <thead class="bg-slate-50 text-slate-700">
+                <tr>
+                    <th class="text-left font-semibold px-4 py-2">Language</th>
+                    <th class="text-left font-semibold px-4 py-2">Read</th>
+                    <th class="text-left font-semibold px-4 py-2">Written</th>
+                    <th class="text-left font-semibold px-4 py-2">Spoken</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="odd:bg-white even:bg-slate-50">
+                    <td class="px-4 py-2 font-medium">English</td>
+                    <td class="px-4 py-2">Good</td>
+                    <td class="px-4 py-2">Good</td>
+                    <td class="px-4 py-2">Good</td>
+                </tr>
+                <tr class="odd:bg-white even:bg-slate-50">
+                    <td class="px-4 py-2 font-medium">French</td>
+                    <td class="px-4 py-2">Excellent</td>
+                    <td class="px-4 py-2">Excellent</td>
+                    <td class="px-4 py-2">Excellent</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Key Qualifications -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-star-check-outline text-afdb-600"></i> Key Qualifications</h3>
+        <div class="prose prose-sm max-w-none text-slate-700">
             <p>
-                Développeur d'applications Web & Mobile
+                Web & Mobile Applications Developer with over 5 years of experience in designing and delivering end-to-end IT solutions across Africa. Strong background in backend and frontend development, data modeling, and DevOps practices.
             </p>
+            <ul>
+                <li><strong>Web Platforms:</strong> Spring Boot (Java), Node.js (AdonisJS), Vue.js (Composition API, Router, Pinia).</li>
+                <li><strong>Mobile:</strong> Flutter (cross-platform, Material & Cupertino guidelines).</li>
+                <li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB (design, administration, optimization).</li>
+                <li><strong>DevOps:</strong> Docker, Ansible, Nginx, GitLab CI/CD, GitHub Actions.</li>
+                <li><strong>Security:</strong> JWT, OAuth2, Keycloak (federated authentication).</li>
+                <li><strong>Workflow & Reporting:</strong> Automated Word/PDF generation, dashboards, internal notifications.</li>
+                <li><strong>Collaboration & Data Collection:</strong> Dynamic forms, activity planning, and team workspaces.</li>
+            </ul>
+            <p>Experienced with multi-country projects (Canada → Africa remittances, pan-African ticketing and e-commerce platforms), with strong teamwork and communication skills.</p>
         </div>
-    </header>
-    <div class="flex justify-evenly flex-col">
-        <div class=" p-5">
-            <div class="mb-7">
-                <h2 class="text-xl font-extrabold uppercase">CONTACTS</h2>
-                <hr>
-                <div class="grid grid-cols-3 gap-2 pt-3">
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-phone"></span> &nbsp;
-                        <span>+237 6 54 49 19 41</span>
-                    </div>
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-phone"></span> &nbsp;
-                        <span>+237 6 89 57 09 81</span>
-                    </div>
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-email"></span> &nbsp;
-                        <span>
-                              <a href="mailto:cyrilletoumi8@gmail.com">
-                                cyrilletoumidev@gmail.com
-                              </a>
-                            </span>
-                    </div>
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-map-marker"></span> &nbsp;
-                        <span>Bafoussam, Cameroun</span>
-                    </div>
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-linkedin"></span> &nbsp;
-                        <a href="https://www.linkedin.com/in/cyrille-toumi/" target="_blank">
-                            linkedin.com/in/cyrille-toumi/
-                        </a>
-                    </div>
-                    <div class="text-base ml-3">
-                        <span class="mdi mdi-github"></span> &nbsp;
-                        <a href="https://github.com/CyrilleSaga" target="_blank">
-                            github.com/CyrilleSaga
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="mb-7">
-                <h2 class="text-xl font-extrabold uppercase">LANGUES</h2>
-                <hr>
-                <div class="grid grid-cols-2 gap-2 pt-3">
-                    <div class="font-medium prose text-justify m-auto">
-                        <span class="">Français:</span> &nbsp;
-                        <span>Lu et Écris</span>
-                    </div>
-                    <div class="font-medium prose text-justify m-auto">
-                        <span class="">Anglais:</span> &nbsp;
-                        <span>Notion de base</span>
-                    </div>
-                </div>
-            </div>
-            <div class="mb-7">
-                <h2 class="text-xl font-extrabold uppercase">
-                    Profil
-                </h2>
-                <hr>
-                <div class="mt-3">
-                    <p class="font-medium prose text-justify">
-                        Je suis un développeur d'applications Web et Mobile, passionné par le développement
-                        d'applications
-                        innovantes et performantes. J'ai une bonne connaissance des technologies Web et Mobiles. Je
-                        suis capable
-                        de travailler en équipe et de m'adapter à tout environnement de travail.
-                    </p>
-                </div>
-            </div>
-            <div class="mb-7">
-                <h2 class="text-xl font-extrabold uppercase">
-                    Formations
-                </h2>
-                <hr>
-                <div class="mt-3">
-                    <div class="mb-5">
-                        <h3 class="font-bold">Licence Academie</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Université de Dschang, Cameroun</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2018 - 2021</span>
-                        </p>
-                    </div>
-                    <div class="mb-5">
-                        <h3 class="font-bold">VueJs, SQL, WordPress, Ansible, DevOps</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Openclassroom, En ligne</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2022 - Jusqu'à present</span>
-                        </p>
-                    </div>
-                    <div class="mb-5">
-                        <h3 class="font-bold">Flutter, SpringBoot, VueJs</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Udemy & Youtube</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2022 - Jusqu'à present</span>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div>
-                <h2 class="text-xl font-extrabold uppercase">CONPÉTENCES</h2>
-                <hr>
-                <div class="font-medium prose text-justify ml-3 mt-3">
-                    <ul class="flex flex-col gap-2 list-disc ml-5">
-                        <span class="text-gray-500 text-[12px]">Frontend / UI / UX</span>
-                        <li>Conception et développement d’interfaces réactives et dynamiques avec Vue.js
-                            (Composition API, Vue Router, Pinia).
-                        </li>
-                        <li>Intégration fluide des maquettes UI/UX en collaboration avec les équipes design.</li>
-                        <li>Maîtrise de Figma pour la conception d’interfaces utilisateur et le prototypage
-                            rapide.
-                        </li>
-                        <li>
-                            Développement d’applications mobiles multiplateformes performantes avec Flutter et Dart,
-                            en respectant les guidelines Material et Cupertino.
-                        </li>
+    </section>
 
-                        <span class="text-gray-500 text-[12px] mt-3">Backend / API</span>
-                        <li>Développement d’API REST robustes et sécurisées avec Spring Framework (Spring Boot,
-                            Spring Security, JWT).
-                        </li>
-                        <li>Conception de services backend modulaires en Node.js avec AdonisJS (validation, Auth,
-                            ORM).
-                        </li>
-                        <li>Mise en place de passerelles d’API performantes et évolutives avec KrakenD.</li>
-                        <li>Conception et orchestration d’architectures microservices évolutives.</li>
-                        <li>Intégration d’authentification fédérée avec Keycloak (OAuth2, OpenID Connect).</li>
-                        <li>
-                            Modélisation, administration et exploitation de bases de données PostgreSQL et MongoDB.
-                        </li>
+    <!-- Education -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-school-outline text-afdb-600"></i> Education (University Level and above only)</h3>
+        <div class="overflow-hidden rounded-xl ring-1 ring-slate-200">
+            <table class="min-w-full text-sm">
+                <thead class="bg-slate-50 text-slate-700">
+                <tr>
+                    <th class="text-left font-semibold px-4 py-2">University – City – Country</th>
+                    <th class="text-left font-semibold px-4 py-2">Period</th>
+                    <th class="text-left font-semibold px-4 py-2">Diploma</th>
+                    <th class="text-left font-semibold px-4 py-2">Main Topic / Major</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="odd:bg-white even:bg-slate-50">
+                    <td class="px-4 py-2">University of Dschang – Dschang – Cameroon</td>
+                    <td class="px-4 py-2">2018 – 2021</td>
+                    <td class="px-4 py-2">Bachelor’s Degree</td>
+                    <td class="px-4 py-2">Computer Science (Software Engineering & Information Systems)</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 
-                        <span class="text-gray-500 text-[12px] mt-3">DevOps et Autre</span>
-                        <li>Automatisation de déploiements avec Ansible (playbooks, rôles, gestion des secrets).
-                        </li>
-                        <li>Configuration et optimisation de serveurs web avec Nginx.</li>
-                        <li>Conteneurisation d'applications avec Docker et orchestration via Docker Compose.</li>
-                        <li>
-                            Mise en place de pipelines CI/CD avec GitLab CI/CD et GitHub Actions pour l’intégration
-                            et le déploiement continus.
-                        </li>
-                    </ul>
-                </div>
-            </div>
+    <!-- Professional Training -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-certificate-outline text-afdb-600"></i> Professional Training</h3>
+        <div class="overflow-hidden rounded-xl ring-1 ring-slate-200">
+            <table class="min-w-full text-sm">
+                <thead class="bg-slate-50 text-slate-700">
+                <tr>
+                    <th class="text-left font-semibold px-4 py-2">Institution – City – Country</th>
+                    <th class="text-left font-semibold px-4 py-2">Type of Training</th>
+                    <th class="text-left font-semibold px-4 py-2">Period</th>
+                    <th class="text-left font-semibold px-4 py-2">Certificates</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="odd:bg-white even:bg-slate-50">
+                    <td class="px-4 py-2">OpenClassrooms – Online</td>
+                    <td class="px-4 py-2">Web & Mobile Development (Flutter, Spring Boot, Vue.js)</td>
+                    <td class="px-4 py-2">2023 – 2025</td>
+                    <td class="px-4 py-2">Certificates</td>
+                </tr>
+                <tr class="odd:bg-white even:bg-slate-50">
+                    <td class="px-4 py-2">OpenClassrooms – Online</td>
+                    <td class="px-4 py-2">DevOps (Docker, Ansible, CI/CD, BI Tools)</td>
+                    <td class="px-4 py-2">2023 – 2025</td>
+                    <td class="px-4 py-2">Certificates</td>
+                </tr>
+                </tbody>
+            </table>
         </div>
-        <div class="p-5">
-            <div>
-                <h2 class="text-xl font-extrabold uppercase">
-                    Expériences Professionnelles
-                </h2>
-                <hr>
-                <div class="mt-3">
-                    <div class="mb-5">
-                        <h3 class="font-bold">Commercial</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">SANLAM, Bafoussam</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2021 - 2022</span>
-                        </p>
-                        <ul class="flex flex-col gap-2 list-disc ml-5">
-                            <li>
-                                <p class="font-medium">
-                                    Prospection de nouveaux clients
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Vente de produits d'assurance
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Suivi des clients
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="mb-5">
-                        <h3 class="font-bold">Stage en développement Web</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Visibility CAM Sarl, Dschang</span> &nbsp;
-                            <span class="text-sm text-gray-500">| Janvier 2020 - Juin 2021</span>
-                        </p>
-                        <ul class="flex flex-col gap-2 list-disc ml-5">
-                            <li>
-                                <p class="font-medium">
-                                    Développement d’API RESTful avec Spring Boot, en respectant les principes de
-                                    l’architecture REST.
-                                    <span class="text-gray-500">(SpringBoot)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Collaboration avec Git et gestion du projet en équipe avec des outils comme
-                                    GitLab/GitHub.
-                                    <span class="text-gray-500">(Git)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Mise en place de l’authentification et de l’autorisation avec Spring Security (JWT,
-                                    rôles, filtres personnalisés).
-                                    <span class="text-gray-500">(SpringBoot)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Structuration de projet avec une architecture modulaire et respect des bonnes
-                                    pratiques du clean code.
-                                    <span class="text-gray-500">(Backend)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Documentation automatique des API avec Swagger/OpenAPI.
-                                    <span class="text-gray-500">(Backend)</span>
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="mb-5">
-                        <h3 class="font-bold">Développement Web & Mobile</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Future Softwares, Yaoundé</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2021 - Jusqu'à present</span>
-                        </p>
-                        <ul class="flex flex-col gap-2 list-disc ml-5">
-                            <li>
-                                <p class="font-medium">
-                                    Création d'une application web pour la gestion des projets
-                                    <span class="text-gray-500">(VueJs)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création des sites web de l'entreprise
-                                    <span class="text-gray-500">(WordPress)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création d'une application mobile pour la numérisation des factures et gestion
-                                    d'un magasin
-                                    <span class="text-gray-500">(Flutter)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création d'une application web et mobile pour effectuer les transferts d'argent
-                                    du Canada vers les
-                                    pays Africains
-                                    <span class="text-gray-500">(Flutter & VueJS)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création des sites web de E-Commerce
-                                    <span class="text-gray-500">(WordPress)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création d'une application mobile pour le suivi du regime alimentaire
-                                    <span class="text-gray-500">(Flutter)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création d'un script pour automatiser la création des utilisateurs sur un VPS
-                                    <span class="text-gray-500">(Ansible)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Création d'un script pour automatiser le déploiement d'openIMIS sur un VPS
-                                    <span class="text-gray-500">(Ansible & Nginx)</span>
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3 class="font-bold">Développement Backend & Deploiment</h3>
-                        <p class="font-medium">
-                            <span class="font-bold text-sm">Makiti SARL, Yaoundé</span> &nbsp;
-                            <span class="text-sm text-gray-500">| 2024 - Jusqu'à present</span>
-                        </p>
-                        <ul class="flex flex-col gap-2 list-disc ml-5">
-                            <li>
-                                <p class="font-medium">
-                                    Création d'une application mobile pour la reservation des tickets de voyages
-                                    (Matoa)
-                                    <span class="text-gray-500">(Flutter)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Développement d'une API REST pour la gestion des utilisateurs et des rôles
-                                    <span class="text-gray-500">(SpringBoot)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Développement d'une API REST pour la gestion des reservations de tickets de
-                                    l'application Matoa,
-                                    Intégration d'une passerelle de paiement et Communication avec d'autres services
-                                    <span class="text-gray-500">(SpringBoot)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Déploiement des services sur VPS avec Docker et Github Actions.
-                                    <span class="text-gray-500">(Docker & Github)</span>
-                                </p>
-                            </li>
-                            <li>
-                                <p class="font-medium">
-                                    Collaboration sur le développement d'un agrégateur de paiement par (MTN Mobile
-                                    Money, Orange Money et Stripe)
-                                    <span class="text-gray-500">(SpringBoot)</span>
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
+    </section>
+
+    <!-- Employment Record -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-briefcase-outline text-afdb-600"></i> Employment Record</h3>
+        <div class="space-y-6">
+            <!-- Makiti -->
+            <div class="border rounded-xl p-4 ring-1 ring-slate-200">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h4 class="font-semibold text-slate-900">Makiti SARL – Yaoundé, Cameroon</h4>
+                    <span class="text-sm text-slate-500">2024 – Present</span>
                 </div>
+                <p class="text-sm text-slate-600 italic">Backend Developer & DevOps Engineer</p>
+                <ul class="mt-2 list-disc list-inside text-sm text-slate-700 space-y-1">
+                    <li>Developed REST APIs for users and ticket booking management (Spring Boot).</li>
+                    <li>Integrated payment gateways (MTN MoMo, Orange Money, Stripe) and service-to-service communication.</li>
+                    <li>Deployed microservices on VPS with Docker and GitHub Actions.</li>
+                    <li>Built monitoring dashboards and automated reporting workflows.</li>
+                </ul>
             </div>
-        </div>
-        <div class="p-5">
-            <h2 class="text-xl font-extrabold uppercase">CENTRE D'INTÉRÊT</h2>
-            <hr>
-            <div class="text-sm ml-3 mt-3">
-                <ul>
-                    <li>
-                        <span class="mdi mdi-music"></span> &nbsp;
-                        <span>Musique</span>
-                    </li>
-                    <li>
-                        <span class="mdi mdi-gamepad"></span> &nbsp;
-                        <span>Jeux vidéo</span>
-                    </li>
-                    <li>
-                        <span class="mdi mdi-movie"></span> &nbsp;
-                        <span>Films</span>
-                    </li>
-                    <li>
-                        <span class="mdi mdi-book"></span> &nbsp;
-                        <span>Lecture</span>
-                    </li>
+            <!-- Future Softwares -->
+            <div class="border rounded-xl p-4 ring-1 ring-slate-200">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h4 class="font-semibold text-slate-900">Future Softwares – Yaoundé, Cameroon</h4>
+                    <span class="text-sm text-slate-500">2021 – Present</span>
+                </div>
+                <p class="text-sm text-slate-600 italic">Fullstack Developer (Web & Mobile)</p>
+                <ul class="mt-2 list-disc list-inside text-sm text-slate-700 space-y-1">
+                    <li>Designed web apps (Vue.js) and mobile apps (Flutter) with clean, modular architecture.</li>
+                    <li>Automated workflows and Word/PDF report generation (Ansible, Nginx).</li>
+                    <li>Delivered cross-border money transfer platform (Canada → Africa).</li>
+                    <li>Built e-commerce websites on WordPress.</li>
+                </ul>
+            </div>
+            <!-- Visibility CAM -->
+            <div class="border rounded-xl p-4 ring-1 ring-slate-200">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h4 class="font-semibold text-slate-900">Visibility CAM SARL – Dschang, Cameroon</h4>
+                    <span class="text-sm text-slate-500">Jan 2020 – Jun 2021</span>
+                </div>
+                <p class="text-sm text-slate-600 italic">Intern – Web Developer</p>
+                <ul class="mt-2 list-disc list-inside text-sm text-slate-700 space-y-1">
+                    <li>Built RESTful APIs with Spring Boot and OpenAPI documentation.</li>
+                    <li>Implemented authentication/authorization with Spring Security (JWT, role-based access).</li>
+                    <li>Applied clean-code principles and modular architecture.</li>
+                </ul>
+            </div>
+            <!-- SANLAM -->
+            <div class="border rounded-xl p-4 ring-1 ring-slate-200">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h4 class="font-semibold text-slate-900">SANLAM – Bafoussam, Cameroon</h4>
+                    <span class="text-sm text-slate-500">2021 – 2022</span>
+                </div>
+                <p class="text-sm text-slate-600 italic">Commercial Agent</p>
+                <ul class="mt-2 list-disc list-inside text-sm text-slate-700 space-y-1">
+                    <li>Prospected new clients and closed sales of insurance products.</li>
+                    <li>Supported customer onboarding and after-sales follow-up.</li>
                 </ul>
             </div>
         </div>
-    </div>
-</div>
-</body>
+    </section>
 
+    <!-- References -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-account-multiple-outline text-afdb-600"></i> References</h3>
+        <p class="text-sm text-slate-600">Provide three referees (no family relation), familiar with your professional abilities. Include: Name, Title, Organization, Phone.</p>
+        <ul class="mt-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Referee 1 – CEO – Future Software – +1 514-592-4661</li>
+            <li>Referee 2 – Project Analyst – Makiti SARL – +237 6 78 74 56 88</li>
+            <li>Referee 3 – Head Agency – SANLAM – +237 6 99 50 84 08</li>
+        </ul>
+    </section>
+
+    <!-- Declaration -->
+    <section class="mt-8">
+        <h3 class="text-base font-semibold text-slate-800 mb-3 flex items-center gap-2"><i class="mdi mdi-file-document-check-outline text-afdb-600"></i> Declaration</h3>
+        <p class="text-sm text-slate-700">I hereby certify that the responses which I provided above are all, to the best of my knowledge, true,
+            complete and accurate. I acknowledge that an inaccurate statement or essential omission in a personal
+            declaration or another document required by the African Development Bank might result in the rejection
+            of my application, termination of my Contract or any other administrative sanction by the Bank. The
+            African Development Bank may verify any statements which I made in this application.</p>
+        <div class="grid sm:grid-cols-1 gap-6 mt-4 text-sm text-slate-700">
+            <p><span class="font-semibold">Date:</span> 30/08/2025 </p>
+            <p><span class="font-semibold">Signature:</span>
+            <img src="img/signature.png" alt="Signature" class="w-[100px]" />
+            </p>
+        </div>
+    </section>
+
+    <section class="page max-w-3xl mx-auto bg-white ring-slate-200 my-6 rounded-2xl">
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <h2 class="text-2xl font-bold text-slate-900 mb-6">Letter of Interest</h2>
+        <div class="prose prose-sm max-w-none text-slate-700 leading-relaxed space-y-4">
+            <p>Dear Sir/Madam,</p>
+
+            <p>
+                I would like to express my interest in the position of <strong>IT & Web Consultant – ECCE</strong>.
+                With more than five years of experience in web and mobile development, backend APIs,
+                and workflow automation, I believe I can contribute effectively to the digital initiatives
+                of the African Development Bank.
+            </p>
+
+            <p>
+                In my recent roles, I have built applications used across Africa, developed dashboards for
+                monitoring activities, and automated report generation in PDF and Word. I enjoy working in
+                collaborative environments and I am motivated to support the ECCE Department in improving
+                efficiency and knowledge sharing.
+            </p>
+
+            <p>
+                I am fluent in French and have good working knowledge of English. I am confident that my skills,
+                dedication, and adaptability make me a strong candidate for this assignment.
+            </p>
+
+            <p>Thank you for considering my application.</p>
+
+            <p class="mt-6">Sincerely,</p>
+            <p><strong>Cyrille TOUMI TCHATCHOUANG</strong><br/>
+                Bafoussam, Cameroon<br/>
+                cyrilletoumidev@gmail.com <br/>
+                +237 654 49 19 41
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer note -->
+<footer class="no-print max-w-3xl mx-auto px-4 pb-10 text-xs text-slate-500">
+    <p>This template follows the African Development Bank (AfDB) Annex I CV structure and is styled with Tailwind CSS via CDN.</p>
+</footer>
+</body>
 </html>
