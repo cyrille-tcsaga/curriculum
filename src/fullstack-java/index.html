@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Cyrille TOUMI TCHATCHOUANG - CV Développeur Full-Stack Java</title>
+    <!--
+        Version Full-Stack Java du CV (la version mobile reste dans src/index.html).
+        Page autonome : CSS intégré, sans Tailwind ni police d'icônes, pour une lecture ATS fiable.
+        PDF : Chrome --headless --no-pdf-header-footer --print-to-pdf=<chemin> file://.../src/fullstack-java/index.html
+    -->
+    <style>
+        @page {
+            size: A4;
+            margin: 13mm 15mm 13mm 15mm;
+        }
+
+        :root {
+            --text: #1f2328;
+            --muted: #4b5563;
+            --accent: #1e3a8a;
+            --rule: #c7d2fe;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            background: #e5e7eb;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10pt;
+            line-height: 1.38;
+            color: var(--text);
+            background: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 13mm 15mm;
+        }
+
+        @media print {
+            html {
+                background: #fff;
+            }
+
+            body {
+                max-width: none;
+                padding: 0;
+            }
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        header {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 7px;
+            margin-bottom: 4px;
+        }
+
+        h1 {
+            font-size: 19pt;
+            letter-spacing: 0;
+            color: var(--accent);
+        }
+
+        .headline {
+            font-size: 12pt;
+            font-weight: bold;
+            margin-top: 2px;
+        }
+
+        .contact {
+            margin-top: 5px;
+            font-size: 9.5pt;
+        }
+
+        .contact p + p {
+            margin-top: 1px;
+        }
+
+        h2 {
+            font-size: 11pt;
+            text-transform: uppercase;
+            color: var(--accent);
+            border-bottom: 1px solid var(--rule);
+            padding-bottom: 2px;
+            margin: 11px 0 5px;
+            break-after: avoid;
+        }
+
+        .entry {
+            break-inside: avoid;
+            margin-bottom: 8px;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        h3 {
+            font-size: 10.5pt;
+        }
+
+        .where {
+            font-weight: bold;
+            color: var(--muted);
+            font-size: 9.5pt;
+        }
+
+        .when {
+            color: var(--muted);
+            font-size: 9.5pt;
+            white-space: nowrap;
+        }
+
+        ul {
+            margin: 3px 0 0 16px;
+        }
+
+        li {
+            margin-bottom: 2px;
+        }
+
+        .skills p {
+            margin-bottom: 2px;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <h1>Cyrille TOUMI TCHATCHOUANG</h1>
+    <p class="headline">Développeur Full-Stack Java | Spring Boot · Vue.js</p>
+    <div class="contact">
+        <p>
+            <span class="label">Téléphone :</span> +237 6 54 49 19 41 / +237 6 89 57 09 81 &nbsp;|&nbsp;
+            <span class="label">Email :</span> <a href="mailto:cyrilletoumidev@gmail.com">cyrilletoumidev@gmail.com</a>
+        </p>
+        <p>
+            <span class="label">LinkedIn :</span> <a href="https://www.linkedin.com/in/cyrille-toumi/">linkedin.com/in/cyrille-toumi</a> &nbsp;|&nbsp;
+            <span class="label">GitHub :</span> <a href="https://github.com/CyrilleSaga">github.com/CyrilleSaga</a>
+        </p>
+        <p>
+            <span class="label">Localisation :</span> Bafoussam, Cameroun &nbsp;|&nbsp;
+            <span class="label">Mobilité :</span> disponible pour une relocalisation à Maurice
+        </p>
+    </div>
+</header>
+
+<section>
+    <h2>Profil</h2>
+    <p>
+        Développeur Full-Stack Java (Java 21, Spring Boot) : conception d'API REST sécurisées avec Spring Security et
+        JWT, modélisation PostgreSQL avec Spring Data JPA / Hibernate et gestion des accès concurrents en base.
+        Interfaces web en Vue.js 3 et TypeScript. Déploiement conteneurisé avec Docker et pipelines CI/CD
+        (GitHub Actions, GitLab CI/CD). Travail en Scrum et Kanban, usage quotidien de l'IA générative avec
+        vérification systématique du code. Atout : applications mobiles Flutter publiées sur l'App Store et Google Play.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Compétences techniques</h2>
+    <p><span class="label">Backend Java :</span> Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate,
+        API REST, authentification JWT (implémentation sans fournisseur externe), Swagger / OpenAPI</p>
+    <p><span class="label">Autres backends :</span> Node.js / AdonisJS, temps réel avec MQTT</p>
+    <p><span class="label">Bases de données :</span> PostgreSQL (verrous pessimistes, SELECT ... FOR UPDATE SKIP LOCKED), Redis</p>
+    <p><span class="label">Front-end :</span> Vue.js 3, Nuxt, TypeScript, Tailwind CSS</p>
+    <p><span class="label">Tests et qualité :</span> tests unitaires, JUnit, Mockito, design patterns (Repository, DTO,
+        Service Layer), Clean Architecture</p>
+    <p><span class="label">DevOps / CI-CD / Infra :</span> Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI/CD,
+        Ansible, VPS (Hetzner, Contabo), Grafana, Grafana Alloy, node_exporter, PromQL, WireGuard</p>
+    <p><span class="label">Mobile :</span> Flutter, Dart, Riverpod, Fastlane, publication App Store et Google Play</p>
+    <p><span class="label">Outils et méthodes :</span> Git, Scrum, Kanban, Jira, Confluence, IA générative (Claude Code :
+        développement, débogage, documentation)</p>
+</section>
+
+<section>
+    <h2>Expériences professionnelles</h2>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Backend Java (Spring Boot) et Mobile (Flutter)</h3>
+            <span class="when">Août 2025 - présent</span>
+        </div>
+        <p class="where">ITCloud Consulting (ITCC), Douala | CDD, temps partiel (4 h par jour, 5 jours sur 5)</p>
+        <ul>
+            <li>Conçu le système de rémunération des ambassadeurs (Spring Boot et Flutter) : contrôle d'accès
+                PBAC/RBAC, tâches planifiées (cron) de calcul périodique et codes de parrainage.</li>
+            <li>Développé le suivi en temps réel des livreurs et des livraisons avec MQTT : position des livreurs,
+                envoi des offres de livraison aux livreurs, réception des événements et publication des changements de
+                statut de livraison.</li>
+            <li>Développé DeleevX Driver, l'application mobile des livreurs DeleevX, en Flutter avec Riverpod pour la
+                gestion d'état (<a href="https://deleevx.com/fr">deleevx.com</a>,
+                <a href="https://apps.apple.com/gh/app/deleevx-driver/id6759069597">App Store</a>,
+                <a href="https://play.google.com/store/apps/details?id=com.itcloudconsultings.deleevx.driver">Google Play</a>).</li>
+            <li>Automatisé la publication Android et iOS (pipeline CI/CD Fastlane, Match, App Store Connect API) et
+                développé les notifications push de type appel entrant pour les demandes de livraison.</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur et DevOps</h3>
+            <span class="when">Juin 2024 - présent</span>
+        </div>
+        <p class="where">Makiti SARL, Yaoundé | CDI, temps partiel (3 jours sur 5)</p>
+        <ul>
+            <li>Développé l'API REST Java / Spring Boot de gestion des utilisateurs, rôles, réservations et paiements,
+                avec intégration de MTN Mobile Money et Orange Money (agrégateurs Moneroo et Swychr) et de Stripe.</li>
+            <li>Sécurisé la distribution des codes promo de l'application Matoa face aux accès concurrents (verrou
+                pessimiste PostgreSQL SELECT ... FOR UPDATE SKIP LOCKED, idempotence) pour éviter les doubles
+                utilisations.</li>
+            <li>Déployé les services sur VPS avec Docker et des pipelines CI/CD GitHub Actions.</li>
+            <li>Développé Matoa, application mobile Flutter de réservation de tickets de voyage et de gestion locative
+                (<a href="https://matoa.io/">matoa.io</a>,
+                <a href="https://apps.apple.com/us/app/matoa/id6680190957">App Store</a>,
+                <a href="https://play.google.com/store/apps/details?id=io.matoa">Google Play</a>).</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Web et Mobile</h3>
+            <span class="when">Avril 2022 - présent</span>
+        </div>
+        <p class="where">Travel in the Future, Yaoundé | CDD</p>
+        <ul>
+            <li>Développé une application web et mobile de transfert d'argent du Canada vers l'Afrique (Vue.js, Flutter).</li>
+            <li>Réalisé des applications web pour les clients de l'entreprise : gestion de projets, sites vitrines et
+                e-commerce (Vue.js, WordPress).</li>
+            <li>Automatisé des déploiements sur VPS avec Ansible et Nginx (création d'utilisateurs, mise en ligne
+                d'openIMIS).</li>
+            <li>Livré deux applications mobiles Flutter en production : numérisation de factures et gestion de stock,
+                suivi de régime alimentaire.</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Web (stage)</h3>
+            <span class="when">Janvier 2020 - Juin 2021</span>
+        </div>
+        <p class="where">Visibility CAM Sarl, Dschang</p>
+        <ul>
+            <li>Développé des API RESTful sécurisées en Java avec Spring Boot et Spring Security (JWT, rôles),
+                documentées avec Swagger / OpenAPI.</li>
+            <li>Travaillé en équipe avec Git (GitLab, GitHub) sur un projet structuré selon les principes du clean code.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projets</h2>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Fondateur, ETS CodexSoft</h3>
+            <span class="when">Mars 2025 - présent</span>
+        </div>
+        <p>Entreprise enregistrée au Cameroun : développement web, mobile et backend, et mise en production
+            d'applications pour des clients réels.</p>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>AutoKool (produit CodexSoft, en production)</h3>
+        </div>
+        <p class="where">SaaS multi-tenant de gestion des auto-écoles au Cameroun</p>
+        <ul>
+            <li>Backend Java / Spring Boot et PostgreSQL, architecture organisée par fonctionnalité (controller, DTO, entity,
+                repository, service, use cases), gestion multi-tenant (inscription des auto-écoles comme tenants).</li>
+            <li>Front web en Nuxt, en ligne sur <a href="https://autokool.codexsoft.dev">autokool.codexsoft.dev</a></li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>HomeFinder (produit CodexSoft, en production)</h3>
+        </div>
+        <p class="where">Plateforme immobilière (marché camerounais) reliant propriétaires, locataires et acheteurs</p>
+        <ul>
+            <li>Backend Java / Spring Boot et PostgreSQL, conteneurisé avec Docker et déployé sur VPS par des pipelines
+                CI/CD GitHub Actions.</li>
+            <li>Gestion des annonces et des profils, leads qualifiés avec vérification OTP par WhatsApp et détection des
+                doublons, paiement Mobile Money, visites virtuelles 360°.</li>
+            <li>Front web en Vue.js et application mobile Flutter optimisée pour les connexions réseau camerounaises,
+                publiée sur Google Play : <a href="https://play.google.com/store/apps/details?id=dev.codexsoft.homefinder">play.google.com/store/apps/details?id=dev.codexsoft.homefinder</a></li>
+        </ul>
+    </div>
+
+    <p class="entry"><span class="label">Hermes :</span> microservice centralisé d'envoi d'emails (AdonisJS, PostgreSQL, Redis).</p>
+    <p class="entry"><span class="label">Sokoo :</span> plateforme e-commerce en microservices (AdonisJS, Kafka, Keycloak,
+        passerelle KrakenD), conception documentée dans Confluence et Jira.</p>
+</section>
+
+<section>
+    <h2>Formation</h2>
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Licence en Informatique et Génie Logiciel</h3>
+            <span class="when">2021</span>
+        </div>
+        <p class="where">Université de Dschang, Cameroun</p>
+        <p>Formation continue : OpenClassrooms, Udemy (Spring Boot, Vue.js, Ansible, DevOps)</p>
+    </div>
+</section>
+
+<section>
+    <h2>Langues</h2>
+    <p><span class="label">Français :</span> langue courante &nbsp;|&nbsp; <span class="label">Anglais :</span> notions de base</p>
+</section>
+</body>
+
+</html>
