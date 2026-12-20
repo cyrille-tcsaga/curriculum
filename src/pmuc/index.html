@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Cyrille TOUMI TCHATCHOUANG - CV Développeur Automatisation, Intégration et DevOps</title>
+    <!--
+        Job-specific variant targeting the PMUC "Développeur IA" offer (Douala).
+        The main CV stays in src/index.html. Standalone page: inline CSS, no Tailwind, no icon font (ATS friendly).
+        Print to PDF from the browser (A4, margins "Default", headers/footers off) or:
+        chromium --headless --no-pdf-header-footer --print-to-pdf=<path> http://localhost:3000/src/pmuc/
+    -->
+    <style>
+        /* One A4 page when printed; margins are handled by @page, not by body padding */
+        @page {
+            size: A4;
+            margin: 9mm 13mm;
+        }
+
+        :root {
+            --text: #1f2328;
+            --muted: #4b5563;
+            --accent: #0f4c5c;
+            --rule: #b9d7dd;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            background: #e5e7eb;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 9.2pt;
+            line-height: 1.24;
+            color: var(--text);
+            background: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 9mm 13mm;
+        }
+
+        @media print {
+            html {
+                background: #fff;
+            }
+
+            body {
+                max-width: none;
+                padding: 0;
+            }
+
+            a {
+                color: inherit;
+            }
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        header {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 6px;
+            margin-bottom: 2px;
+        }
+
+        h1 {
+            font-size: 18pt;
+            color: var(--accent);
+        }
+
+        .headline {
+            font-size: 11.5pt;
+            font-weight: bold;
+            margin-top: 1px;
+        }
+
+        .contact {
+            margin-top: 4px;
+            font-size: 9pt;
+        }
+
+        h2 {
+            font-size: 10.5pt;
+            text-transform: uppercase;
+            color: var(--accent);
+            border-bottom: 1px solid var(--rule);
+            padding-bottom: 2px;
+            margin: 7px 0 3px;
+            break-after: avoid;
+        }
+
+        .entry {
+            break-inside: avoid;
+            margin-bottom: 4px;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        h3 {
+            font-size: 10pt;
+        }
+
+        .where {
+            font-weight: bold;
+            color: var(--muted);
+            font-size: 9pt;
+        }
+
+        .when {
+            color: var(--muted);
+            font-size: 9pt;
+            white-space: nowrap;
+        }
+
+        ul {
+            margin: 2px 0 0 15px;
+        }
+
+        li {
+            margin-bottom: 1px;
+        }
+
+        .skills p {
+            margin-bottom: 2px;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <h1>Cyrille TOUMI TCHATCHOUANG</h1>
+    <p class="headline">Développeur Automatisation, Intégration et DevOps, orienté IA</p>
+    <div class="contact">
+        <p>
+            <span class="label">Téléphone :</span> +237 6 54 49 19 41 / +237 6 89 57 09 81 &nbsp;|&nbsp;
+            <span class="label">Email :</span> <a href="mailto:cyrilletoumidev@gmail.com">cyrilletoumidev@gmail.com</a> &nbsp;|&nbsp;
+            <span class="label">Localisation :</span> Bafoussam, Cameroun
+        </p>
+        <p>
+            <span class="label">LinkedIn :</span> <a href="https://www.linkedin.com/in/cyrille-toumi/">linkedin.com/in/cyrille-toumi</a> &nbsp;|&nbsp;
+            <span class="label">GitHub :</span> <a href="https://github.com/CyrilleSaga">github.com/CyrilleSaga</a>
+        </p>
+    </div>
+</header>
+
+<section>
+    <h2>Profil</h2>
+    <p>
+        Développeur orienté automatisation et DevOps : conteneurisation Docker, pipelines CI/CD (GitHub Actions,
+        GitLab CI/CD, Fastlane), déploiements automatisés avec Ansible et mise en production sur VPS. Intégration de
+        systèmes et d'API tierces (Mobile Money via Moneroo et Swychr, Stripe, temps réel MQTT) au sein d'API REST
+        sécurisées (JWT, RBAC/PBAC). Usage quotidien de l'IA générative dans le développement et montée en compétence
+        sur les LLM.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Compétences techniques</h2>
+    <p><span class="label">Intégration et API :</span> API REST, Swagger / OpenAPI, intégration de paiements
+        (MTN Mobile Money et Orange Money via Moneroo et Swychr, Stripe), temps réel MQTT, Kafka, passerelle KrakenD</p>
+    <p><span class="label">DevOps et infrastructure :</span> Docker, Docker Compose, GitHub Actions, GitLab CI/CD,
+        Ansible, Nginx, VPS (Hetzner, Contabo)</p>
+    <p><span class="label">Sécurité et observabilité :</span> authentification JWT, Spring Security, contrôle d'accès
+        RBAC/PBAC, Keycloak, WireGuard, Grafana, Grafana Alloy, node_exporter, PromQL</p>
+    <p><span class="label">Backend et données :</span> Java 21 / Spring Boot, Node.js / AdonisJS, SQL, PostgreSQL
+        (verrous, gestion de la concurrence), Redis</p>
+    <p><span class="label">IA générative :</span> Claude Code (développement, débogage, documentation)</p>
+    <p><span class="label">Outils et méthodes :</span> Git, Scrum, Kanban, Jira, Confluence</p>
+    <p><span class="label">Mobile :</span> Flutter, Dart, Riverpod, Fastlane, publication App Store et Google Play</p>
+</section>
+
+<section>
+    <h2>Expériences professionnelles</h2>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur et DevOps</h3>
+            <span class="when">Juin 2024 - présent</span>
+        </div>
+        <p class="where">Makiti SARL, Yaoundé | CDI, temps partiel (3 jours sur 5)</p>
+        <ul>
+            <li>Intégré les paiements MTN Mobile Money et Orange Money (agrégateurs Moneroo et Swychr) et Stripe dans
+                l'API REST Spring Boot de gestion des utilisateurs, rôles, réservations et paiements.</li>
+            <li>Mis en production les services sur VPS : conteneurisation Docker et pipelines CI/CD GitHub Actions.</li>
+            <li>Sécurisé la distribution des codes promo face aux accès concurrents (verrou pessimiste PostgreSQL
+                SELECT ... FOR UPDATE SKIP LOCKED, idempotence) pour supprimer les doubles utilisations.</li>
+            <li>Développé Matoa, application mobile Flutter de réservation de tickets et de gestion locative.</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Backend et Mobile</h3>
+            <span class="when">Août 2025 - présent</span>
+        </div>
+        <p class="where">ITCloud Consulting (ITCC), Douala | CDD, temps partiel (4 h par jour, 5 jours sur 5)</p>
+        <ul>
+            <li>Intégré le suivi en temps réel des livreurs avec MQTT : position des livreurs, envoi des offres de
+                livraison, réception des événements et publication des changements de statut.</li>
+            <li>Conçu le système de rémunération des ambassadeurs (Spring Boot et Flutter) : contrôle d'accès
+                PBAC/RBAC, tâches planifiées (cron) de calcul périodique et codes de parrainage.</li>
+            <li>Développé DeleevX Driver (Flutter, Riverpod) et automatisé sa publication Android et iOS jusqu'aux
+                stores (pipeline CI/CD Fastlane, Match, App Store Connect API).</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Web et Mobile</h3>
+            <span class="when">Avril 2022 - présent</span>
+        </div>
+        <p class="where">Travel in the Future, Yaoundé | CDD</p>
+        <ul>
+            <li>Automatisé les déploiements sur VPS avec Ansible et Nginx (création d'utilisateurs, mise en ligne
+                d'openIMIS).</li>
+            <li>Développé une application web et mobile de transfert d'argent du Canada vers l'Afrique (Vue.js, Flutter).</li>
+            <li>Livré des applications web clients (Vue.js, WordPress) et deux applications mobiles Flutter en production.</li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-head">
+            <h3>Développeur Web (stage)</h3>
+            <span class="when">Janvier 2020 - Juin 2021</span>
+        </div>
+        <p class="where">Visibility CAM Sarl, Dschang</p>
+        <ul>
+            <li>Développé des API RESTful sécurisées avec Spring Boot et Spring Security (JWT, rôles), documentées avec
+                Swagger / OpenAPI, en équipe avec Git (GitLab, GitHub).</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projets</h2>
+    <p class="where">Fondateur d'ETS CodexSoft (mars 2025 - présent), entreprise enregistrée au Cameroun : mise en
+        production d'applications pour des clients réels.</p>
+
+    <ul class="entry">
+        <li><span class="label">HomeFinder (en production) :</span> plateforme immobilière déployée sur VPS (Spring Boot,
+            PostgreSQL, Docker, CI/CD GitHub Actions), intégrant la vérification OTP par WhatsApp, la détection des
+            doublons de leads et le paiement Mobile Money.</li>
+        <li><span class="label">AutoKool (en production) :</span> SaaS multi-tenant de gestion des auto-écoles (Spring Boot,
+            PostgreSQL, Nuxt) : <a href="https://autokool.codexsoft.dev">autokool.codexsoft.dev</a>.</li>
+        <li><span class="label">Hermes :</span> microservice centralisé d'envoi d'emails (AdonisJS, PostgreSQL, Redis).
+            <span class="label">Sokoo :</span> e-commerce en microservices (AdonisJS, Kafka, Keycloak, KrakenD).</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Formation et langues</h2>
+    <p><span class="label">Licence en Informatique et Génie Logiciel</span>, Université de Dschang (2021). Formation
+        continue : OpenClassrooms, Udemy (DevOps, Ansible, Spring Boot). <span class="label">Langues :</span> français
+        courant, anglais notions de base.</p>
+</section>
+</body>
+
+</html>
